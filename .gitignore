@@ -1,0 +1,14 @@
+# Directorios de compilación de Maven
+/target/
+# Archivos de configuración de IntelliJ
+.idea/
+*.iml
+# Archivos de configuración de VS Code
+.vscode/
+
+# Archivos de logs y temporales
+*.log
+temp/
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
